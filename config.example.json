@@ -1,0 +1,37 @@
+{
+  "_comment": "Example configuration for Cost Centre Lookup. The app stores its live config in the browser's localStorage via the settings panel — this file is for reference only.",
+
+  "_table_example": {
+    "storageType":        "table",
+    "storageAccount":     "mystorageaccount",
+    "sasToken":           "?sv=2021-06-08&ss=t&srt=o&sp=r&se=2027-01-01T00:00:00Z&spr=https&sig=REPLACE_WITH_YOUR_SIG",
+    "tableName":          "CostCentres",
+    "tableCodeColumn":    "RowKey",
+    "tableNameColumn":    "Name",
+    "tableSearchColumns": ["Name", "Description", "Department"]
+  },
+
+  "_blob_json_example": {
+    "storageType":     "blob",
+    "storageAccount":  "mystorageaccount",
+    "sasToken":        "?sv=2021-06-08&ss=b&srt=o&sp=r&se=2027-01-01T00:00:00Z&spr=https&sig=REPLACE_WITH_YOUR_SIG",
+    "blobContainer":   "data",
+    "blobName":        "costcentres.json",
+    "blobFormat":      "json",
+    "blobCodeField":   "code",
+    "blobNameField":   "name",
+    "blobSearchFields": ["name", "description", "department"]
+  },
+
+  "_blob_csv_example": {
+    "storageType":     "blob",
+    "storageAccount":  "mystorageaccount",
+    "sasToken":        "?sv=2021-06-08&ss=b&srt=o&sp=r&se=2027-01-01T00:00:00Z&spr=https&sig=REPLACE_WITH_YOUR_SIG",
+    "blobContainer":   "data",
+    "blobName":        "costcentres.csv",
+    "blobFormat":      "csv",
+    "blobCodeField":   "code",
+    "blobNameField":   "name",
+    "blobSearchFields": ["name", "description", "department"]
+  }
+}
