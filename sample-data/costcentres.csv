@@ -1,0 +1,17 @@
+code,name,department,description
+CC-0100,IT Infrastructure,Information Technology,"Core servers, networking, and data-centre costs"
+CC-0101,Software Licensing,Information Technology,Enterprise software subscriptions and SaaS licences
+CC-0102,Cloud Services,Information Technology,"Azure, Microsoft 365, and other cloud platform spend"
+CC-0103,IT Security,Information Technology,"Endpoint protection, SIEM, and security tooling"
+CC-0200,Finance Operations,Finance,Day-to-day finance and accounting operations
+CC-0201,Accounts Payable,Finance,Supplier invoice processing and payments
+CC-0202,Accounts Receivable,Finance,Customer invoicing and collections
+CC-0300,Human Resources,People & Culture,"Recruitment, onboarding, and HR systems"
+CC-0301,Learning & Development,People & Culture,Training programmes and certifications
+CC-0400,Marketing,Marketing,"Brand, campaigns, and digital marketing"
+CC-0401,Events & Sponsorships,Marketing,"Conferences, trade shows, and sponsorship costs"
+CC-0500,Sales Operations,Sales,"CRM, sales tools, and enablement"
+CC-0600,Facilities,Operations,"Office rent, utilities, and maintenance"
+CC-0601,Travel & Expenses,Operations,"Business travel, accommodation, and subsistence"
+CC-0700,Research & Development,Engineering,Product innovation and R&D investment
+CC-0701,DevOps & Tooling,Engineering,"CI/CD pipelines, developer tooling, and environments"

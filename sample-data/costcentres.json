@@ -1,0 +1,18 @@
+[
+  { "code": "CC-0100", "name": "IT Infrastructure",       "department": "Information Technology", "description": "Core servers, networking, and data-centre costs" },
+  { "code": "CC-0101", "name": "Software Licensing",      "department": "Information Technology", "description": "Enterprise software subscriptions and SaaS licences" },
+  { "code": "CC-0102", "name": "Cloud Services",          "department": "Information Technology", "description": "Azure, Microsoft 365, and other cloud platform spend" },
+  { "code": "CC-0103", "name": "IT Security",             "department": "Information Technology", "description": "Endpoint protection, SIEM, and security tooling" },
+  { "code": "CC-0200", "name": "Finance Operations",      "department": "Finance",                "description": "Day-to-day finance and accounting operations" },
+  { "code": "CC-0201", "name": "Accounts Payable",        "department": "Finance",                "description": "Supplier invoice processing and payments" },
+  { "code": "CC-0202", "name": "Accounts Receivable",     "department": "Finance",                "description": "Customer invoicing and collections" },
+  { "code": "CC-0300", "name": "Human Resources",         "department": "People & Culture",       "description": "Recruitment, onboarding, and HR systems" },
+  { "code": "CC-0301", "name": "Learning & Development",  "department": "People & Culture",       "description": "Training programmes and certifications" },
+  { "code": "CC-0400", "name": "Marketing",               "department": "Marketing",              "description": "Brand, campaigns, and digital marketing" },
+  { "code": "CC-0401", "name": "Events & Sponsorships",   "department": "Marketing",              "description": "Conferences, trade shows, and sponsorship costs" },
+  { "code": "CC-0500", "name": "Sales Operations",        "department": "Sales",                  "description": "CRM, sales tools, and enablement" },
+  { "code": "CC-0600", "name": "Facilities",              "department": "Operations",             "description": "Office rent, utilities, and maintenance" },
+  { "code": "CC-0601", "name": "Travel & Expenses",       "department": "Operations",             "description": "Business travel, accommodation, and subsistence" },
+  { "code": "CC-0700", "name": "Research & Development",  "department": "Engineering",            "description": "Product innovation and R&D investment" },
+  { "code": "CC-0701", "name": "DevOps & Tooling",        "department": "Engineering",            "description": "CI/CD pipelines, developer tooling, and environments" }
+]
